@@ -39,15 +39,19 @@ FitPal is being built around a few principles:
 
 ## 🖼️ Screenshots
 
-Screenshots and additional visuals are available in the [FitPal media folder](https://drive.google.com/drive/folders/1TXHLepTKt_5d79sCCcUWDcWZOvlmgV8q?usp=sharing).
+Browse additional visuals in the [FitPal media folder](https://drive.google.com/drive/folders/1TXHLepTKt_5d79sCCcUWDcWZOvlmgV8q?usp=sharing), or upload new screenshots directly to [`assets/screenshots/`](assets/screenshots/).
 
-| Home | Food logging |
-|---|---|
-| [View in media folder](https://drive.google.com/drive/folders/1TXHLepTKt_5d79sCCcUWDcWZOvlmgV8q?usp=sharing) | [View in media folder](https://drive.google.com/drive/folders/1TXHLepTKt_5d79sCCcUWDcWZOvlmgV8q?usp=sharing) |
+| Home Dashboard | Macros & Today's Meals | Macro Breakdown |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/01-home-dashboard.jpg" alt="Home Dashboard" width="240" /> | <img src="assets/screenshots/02-home-macros-meals.jpg" alt="Macros and Today's Meals" width="240" /> | <img src="assets/screenshots/03-macro-breakdown.jpg" alt="Daily Protein Breakdown" width="240" /> |
 
-| Progress | Quick actions |
-|---|---|
-| _Add screenshot_ | _Add screenshot_ |
+| Fitness Diary | Habits & Training | Radial Quick Actions |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/04-fitness-diary.jpg" alt="Fitness Diary" width="240" /> | <img src="assets/screenshots/05-habits-training.jpg" alt="Habits and Training" width="240" /> | <img src="assets/screenshots/06-quick-log-radial.jpg" alt="Radial Quick Actions Menu" width="240" /> |
+
+| Profile Overview | Find People | Navigation Drawer |
+|:---:|:---:|:---:|
+| <img src="assets/screenshots/07-profile-overview.jpg" alt="Profile Overview" width="240" /> | <img src="assets/screenshots/08-find-people.jpg" alt="Find People" width="240" /> | <img src="assets/screenshots/09-navigation-drawer.jpg" alt="Navigation Drawer" width="240" /> |
 
 ## 🛠️ Development
 
