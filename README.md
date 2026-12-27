@@ -12,7 +12,7 @@ I designed the experience and developed both the app interface and its supportin
 
 [▶️ Watch the FitPal Demo](https://drive.google.com/file/d/1bo0_1d-BXaX5dRszI1ITQ6ZYBxzGT5P9/view?usp=sharing)
 
-**Screenshots, demo recordings, and project media:** [View the FitPal media folder](https://drive.google.com/drive/folders/1WEomoQ1_vY35jC7TWENFzZafv1PMglFq?usp=sharing)
+**Screenshots, demo recordings, and project media:** [View the FitPal media folder](https://drive.google.com/drive/folders/1TXHLepTKt_5d79sCCcUWDcWZOvlmgV8q?usp=sharing)
 
 ## ✨ What FitPal includes
 
@@ -39,11 +39,11 @@ FitPal is being built around a few principles:
 
 ## 🖼️ Screenshots
 
-Screenshots and additional visuals are available in the [FitPal media folder](https://drive.google.com/drive/folders/1WEomoQ1_vY35jC7TWENFzZafv1PMglFq?usp=sharing).
+Screenshots and additional visuals are available in the [FitPal media folder](https://drive.google.com/drive/folders/1TXHLepTKt_5d79sCCcUWDcWZOvlmgV8q?usp=sharing).
 
 | Home | Food logging |
 |---|---|
-| [View in media folder](https://drive.google.com/drive/folders/1WEomoQ1_vY35jC7TWENFzZafv1PMglFq?usp=sharing) | [View in media folder](https://drive.google.com/drive/folders/1WEomoQ1_vY35jC7TWENFzZafv1PMglFq?usp=sharing) |
+| [View in media folder](https://drive.google.com/drive/folders/1TXHLepTKt_5d79sCCcUWDcWZOvlmgV8q?usp=sharing) | [View in media folder](https://drive.google.com/drive/folders/1TXHLepTKt_5d79sCCcUWDcWZOvlmgV8q?usp=sharing) |
 
 | Progress | Quick actions |
 |---|---|
