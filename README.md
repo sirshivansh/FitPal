@@ -10,10 +10,9 @@ I designed the experience and developed both the app interface and its supportin
 
 ## 🎬 Demo
 
-_Add your demo video link here._
+[▶️ Watch the FitPal Demo](https://drive.google.com/file/d/1bo0_1d-BXaX5dRszI1ITQ6ZYBxzGT5P9/view?usp=sharing)
 
-<!-- Replace the placeholder below with a GIF or video preview when ready. -->
-<!-- ![FitPal demo](assets/demo.gif) -->
+**Screenshots, demo recordings, and project media:** [View the FitPal media folder](https://drive.google.com/drive/folders/1WEomoQ1_vY35jC7TWENFzZafv1PMglFq?usp=sharing)
 
 ## ✨ What FitPal includes
 
@@ -40,11 +39,11 @@ FitPal is being built around a few principles:
 
 ## 🖼️ Screenshots
 
-_Add screenshots to the `assets/` folder and link them here._
+Screenshots and additional visuals are available in the [FitPal media folder](https://drive.google.com/drive/folders/1WEomoQ1_vY35jC7TWENFzZafv1PMglFq?usp=sharing).
 
 | Home | Food logging |
 |---|---|
-| _Add screenshot_ | _Add screenshot_ |
+| [View in media folder](https://drive.google.com/drive/folders/1WEomoQ1_vY35jC7TWENFzZafv1PMglFq?usp=sharing) | [View in media folder](https://drive.google.com/drive/folders/1WEomoQ1_vY35jC7TWENFzZafv1PMglFq?usp=sharing) |
 
 | Progress | Quick actions |
 |---|---|
